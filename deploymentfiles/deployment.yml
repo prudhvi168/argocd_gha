@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: webcont
-          image: prudhvimaheshwaram/argocdwebapp:5
+          image: prudhvimaheshwaram/argocdwebapp:6
 
           ports:
             - containerPort: 8080
